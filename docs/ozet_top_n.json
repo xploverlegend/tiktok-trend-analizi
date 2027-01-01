@@ -1,0 +1,714 @@
+{
+  "secenekler": [
+    3,
+    5,
+    10,
+    50
+  ],
+  "aylar": [
+    "2026-11",
+    "2026-12"
+  ],
+  "veri": {
+    "2026-11": {
+      "3": [
+        {
+          "etiket": "Video #1",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #2",
+          "verim": 1822765621.0,
+          "izlenme": 1822765621
+        },
+        {
+          "etiket": "Check out leah halton’s video! #TikT",
+          "verim": 1303852033.0,
+          "izlenme": 1303852033
+        }
+      ],
+      "5": [
+        {
+          "etiket": "Video #1",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #2",
+          "verim": 1822765621.0,
+          "izlenme": 1822765621
+        },
+        {
+          "etiket": "Check out leah halton’s video! #TikT",
+          "verim": 1303852033.0,
+          "izlenme": 1303852033
+        },
+        {
+          "etiket": "Video #4",
+          "verim": 607269059.0,
+          "izlenme": 607269059
+        },
+        {
+          "etiket": "Check out EyeShield TV’s video! #Tik",
+          "verim": 605897178.0,
+          "izlenme": 605897178
+        }
+      ],
+      "10": [
+        {
+          "etiket": "Video #1",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #2",
+          "verim": 1822765621.0,
+          "izlenme": 1822765621
+        },
+        {
+          "etiket": "Check out leah halton’s video! #TikT",
+          "verim": 1303852033.0,
+          "izlenme": 1303852033
+        },
+        {
+          "etiket": "Video #4",
+          "verim": 607269059.0,
+          "izlenme": 607269059
+        },
+        {
+          "etiket": "Check out EyeShield TV’s video! #Tik",
+          "verim": 605897178.0,
+          "izlenme": 605897178
+        },
+        {
+          "etiket": "Check out Zach Choi’s video! #TikTok",
+          "verim": 558567223.0,
+          "izlenme": 558567223
+        },
+        {
+          "etiket": "Check out Tool_Tips’s video! #TikTok",
+          "verim": 550456124.0,
+          "izlenme": 550456124
+        },
+        {
+          "etiket": "Valstech 👩🏻‍💻 さんの動画をチェックして！ #TikTok ",
+          "verim": 546531237.0,
+          "izlenme": 546531237
+        },
+        {
+          "etiket": "Check out Nyadollie’s video! #TikTok",
+          "verim": 516498863.0,
+          "izlenme": 516498863
+        },
+        {
+          "etiket": "Regarde cette vidéo de Tocata ! #Tik",
+          "verim": 483467960.0,
+          "izlenme": 483467960
+        }
+      ],
+      "50": [
+        {
+          "etiket": "Video #1",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #2",
+          "verim": 1822765621.0,
+          "izlenme": 1822765621
+        },
+        {
+          "etiket": "Check out leah halton’s video! #TikT",
+          "verim": 1303852033.0,
+          "izlenme": 1303852033
+        },
+        {
+          "etiket": "Video #4",
+          "verim": 607269059.0,
+          "izlenme": 607269059
+        },
+        {
+          "etiket": "Check out EyeShield TV’s video! #Tik",
+          "verim": 605897178.0,
+          "izlenme": 605897178
+        },
+        {
+          "etiket": "Check out Zach Choi’s video! #TikTok",
+          "verim": 558567223.0,
+          "izlenme": 558567223
+        },
+        {
+          "etiket": "Check out Tool_Tips’s video! #TikTok",
+          "verim": 550456124.0,
+          "izlenme": 550456124
+        },
+        {
+          "etiket": "Valstech 👩🏻‍💻 さんの動画をチェックして！ #TikTok ",
+          "verim": 546531237.0,
+          "izlenme": 546531237
+        },
+        {
+          "etiket": "Check out Nyadollie’s video! #TikTok",
+          "verim": 516498863.0,
+          "izlenme": 516498863
+        },
+        {
+          "etiket": "Regarde cette vidéo de Tocata ! #Tik",
+          "verim": 483467960.0,
+          "izlenme": 483467960
+        },
+        {
+          "etiket": "Check out Gorilla TikTok’s video! #T",
+          "verim": 452480955.0,
+          "izlenme": 452480955
+        },
+        {
+          "etiket": "Check out Camila Pudim’s video! #Tik",
+          "verim": 447336191.0,
+          "izlenme": 447336191
+        },
+        {
+          "etiket": "Check out AI Viral Shorts’s video! #",
+          "verim": 430678721.0,
+          "izlenme": 430678721
+        },
+        {
+          "etiket": "Check out Lauren Grey’s video! #TikT",
+          "verim": 415084144.0,
+          "izlenme": 415084144
+        },
+        {
+          "etiket": "Video #15",
+          "verim": 408340382.0,
+          "izlenme": 408340382
+        },
+        {
+          "etiket": "Check out Enejota’s video! #TikTok >",
+          "verim": 397877690.0,
+          "izlenme": 397877690
+        },
+        {
+          "etiket": "Check out somnicore’s video! #TikTok",
+          "verim": 392546554.0,
+          "izlenme": 392546554
+        },
+        {
+          "etiket": "Check out IShowSpeed’s video! #TikTo",
+          "verim": 382109725.0,
+          "izlenme": 382109725
+        },
+        {
+          "etiket": "Check out 是曼玉不是鳗鱼’s video! #TikTok >",
+          "verim": 381459801.0,
+          "izlenme": 381459801
+        },
+        {
+          "etiket": "Check out ملك الوحوش 🇦🇪’s video! #Ti",
+          "verim": 374828309.0,
+          "izlenme": 374828309
+        },
+        {
+          "etiket": "Check out Jess Tawil’s video! #TikTo",
+          "verim": 371966253.0,
+          "izlenme": 371966253
+        },
+        {
+          "etiket": "Check out ملك الوحوش 🇦🇪’s video! #Ti",
+          "verim": 359557594.0,
+          "izlenme": 359557594
+        },
+        {
+          "etiket": "Check out fcbarcelona’s video! #TikT",
+          "verim": 347868201.0,
+          "izlenme": 347868201
+        },
+        {
+          "etiket": "Schau dir Lubee Bat Conservancys Vid",
+          "verim": 343354472.0,
+          "izlenme": 343354472
+        },
+        {
+          "etiket": "Check out バヤシ🥑Bayashi’s video! #TikT",
+          "verim": 339202823.0,
+          "izlenme": 339202823
+        },
+        {
+          "etiket": "Check out Drew Nori’s video! #TikTok",
+          "verim": 336858992.0,
+          "izlenme": 336858992
+        },
+        {
+          "etiket": "Check out IShowSpeed’s video! #TikTo",
+          "verim": 335166414.0,
+          "izlenme": 335166414
+        },
+        {
+          "etiket": "Check out Mica & Brian’s video! #Tik",
+          "verim": 333578996.0,
+          "izlenme": 333578996
+        },
+        {
+          "etiket": "Check out 𝒮𝒶𝓇𝒶𝒽’s video! #TikTok >",
+          "verim": 333457000.0,
+          "izlenme": 333457000
+        },
+        {
+          "etiket": "Check out Chipmunks of TikTok’s vide",
+          "verim": 332026963.0,
+          "izlenme": 332026963
+        },
+        {
+          "etiket": "Check out IShowSpeed’s video! #TikTo",
+          "verim": 326426580.0,
+          "izlenme": 326426580
+        },
+        {
+          "etiket": "Check out x0tkin’s video! #TikTok >",
+          "verim": 326207442.0,
+          "izlenme": 326207442
+        },
+        {
+          "etiket": "Check out IShowSpeed’s video! #TikTo",
+          "verim": 318824598.0,
+          "izlenme": 318824598
+        },
+        {
+          "etiket": "ลองดูวิดีโอของ Pupu Prae พุพุแพร สิ!",
+          "verim": 300729951.0,
+          "izlenme": 300729951
+        },
+        {
+          "etiket": "Video #35",
+          "verim": 293142486.0,
+          "izlenme": 293142486
+        },
+        {
+          "etiket": "Check out Lazada Indonesia’s video! ",
+          "verim": 285974903.0,
+          "izlenme": 285974903
+        },
+        {
+          "etiket": "Guarda il video di bori_csaladi_gazd",
+          "verim": 282675951.0,
+          "izlenme": 282675951
+        },
+        {
+          "etiket": "Video #38",
+          "verim": 280611755.0,
+          "izlenme": 280611755
+        },
+        {
+          "etiket": "Check out EmikoO’s video! #TikTok >",
+          "verim": 279423935.0,
+          "izlenme": 279423935
+        },
+        {
+          "etiket": "Check out Brooke Monk’s video! #TikT",
+          "verim": 274712351.0,
+          "izlenme": 274712351
+        },
+        {
+          "etiket": "Check out Real Madrid C.F.’s video! ",
+          "verim": 268074201.0,
+          "izlenme": 268074201
+        },
+        {
+          "etiket": "Check out IShowSpeed’s video! #TikTo",
+          "verim": 265022099.0,
+          "izlenme": 265022099
+        },
+        {
+          "etiket": "Check out FurnishFlex’s video! #TikT",
+          "verim": 263885328.0,
+          "izlenme": 263885328
+        },
+        {
+          "etiket": "Check out Kral10’s video! #TikTok >",
+          "verim": 260342308.0,
+          "izlenme": 260342308
+        },
+        {
+          "etiket": "Schau dir michaeljackton.officials V",
+          "verim": 256863893.0,
+          "izlenme": 256863893
+        },
+        {
+          "etiket": "Check out Urban Theory’s video! #Tik",
+          "verim": 256339700.0,
+          "izlenme": 256339700
+        },
+        {
+          "etiket": "Check out 是曼玉不是鳗鱼’s video! #TikTok >",
+          "verim": 255967301.0,
+          "izlenme": 255967301
+        },
+        {
+          "etiket": "Video #48",
+          "verim": 253832378.0,
+          "izlenme": 253832378
+        },
+        {
+          "etiket": "Check out IShowSpeed’s video! #TikTo",
+          "verim": 252510428.0,
+          "izlenme": 252510428
+        },
+        {
+          "etiket": "Check out Ouzz le fou’s video! #TikT",
+          "verim": 250751137.0,
+          "izlenme": 250751137
+        }
+      ]
+    },
+    "2026-12": {
+      "3": [
+        {
+          "etiket": "Video #1",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #2",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #3",
+          "verim": 674806545.0,
+          "izlenme": 674806545
+        }
+      ],
+      "5": [
+        {
+          "etiket": "Video #1",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #2",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #3",
+          "verim": 674806545.0,
+          "izlenme": 674806545
+        },
+        {
+          "etiket": "Video #4",
+          "verim": 617333047.0,
+          "izlenme": 617333047
+        },
+        {
+          "etiket": "Video #5",
+          "verim": 516644951.0,
+          "izlenme": 516644951
+        }
+      ],
+      "10": [
+        {
+          "etiket": "Video #1",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #2",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #3",
+          "verim": 674806545.0,
+          "izlenme": 674806545
+        },
+        {
+          "etiket": "Video #4",
+          "verim": 617333047.0,
+          "izlenme": 617333047
+        },
+        {
+          "etiket": "Video #5",
+          "verim": 516644951.0,
+          "izlenme": 516644951
+        },
+        {
+          "etiket": "Check out Natalie Reynolds’s video! ",
+          "verim": 457302902.0,
+          "izlenme": 457302902
+        },
+        {
+          "etiket": "Video #7",
+          "verim": 456102552.0,
+          "izlenme": 456102552
+        },
+        {
+          "etiket": "Check out Tati en Corea’s video! #Ti",
+          "verim": 453940265.0,
+          "izlenme": 453940265
+        },
+        {
+          "etiket": "Video #9",
+          "verim": 423424960.0,
+          "izlenme": 423424960
+        },
+        {
+          "etiket": "Video #10",
+          "verim": 356554103.0,
+          "izlenme": 356554103
+        }
+      ],
+      "50": [
+        {
+          "etiket": "Video #1",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #2",
+          "verim": 2147483597.0,
+          "izlenme": 2147483597
+        },
+        {
+          "etiket": "Video #3",
+          "verim": 674806545.0,
+          "izlenme": 674806545
+        },
+        {
+          "etiket": "Video #4",
+          "verim": 617333047.0,
+          "izlenme": 617333047
+        },
+        {
+          "etiket": "Video #5",
+          "verim": 516644951.0,
+          "izlenme": 516644951
+        },
+        {
+          "etiket": "Check out Natalie Reynolds’s video! ",
+          "verim": 457302902.0,
+          "izlenme": 457302902
+        },
+        {
+          "etiket": "Video #7",
+          "verim": 456102552.0,
+          "izlenme": 456102552
+        },
+        {
+          "etiket": "Check out Tati en Corea’s video! #Ti",
+          "verim": 453940265.0,
+          "izlenme": 453940265
+        },
+        {
+          "etiket": "Video #9",
+          "verim": 423424960.0,
+          "izlenme": 423424960
+        },
+        {
+          "etiket": "Video #10",
+          "verim": 356554103.0,
+          "izlenme": 356554103
+        },
+        {
+          "etiket": "Schau dir Deformtubes Video an! #Tik",
+          "verim": 355762818.0,
+          "izlenme": 355762818
+        },
+        {
+          "etiket": "Video #12",
+          "verim": 351689443.0,
+          "izlenme": 351689443
+        },
+        {
+          "etiket": "Check out FIFA World Cup’s video! #T",
+          "verim": 337664421.0,
+          "izlenme": 337664421
+        },
+        {
+          "etiket": "Video #14",
+          "verim": 333232158.0,
+          "izlenme": 333232158
+        },
+        {
+          "etiket": "Video #15",
+          "verim": 329624555.0,
+          "izlenme": 329624555
+        },
+        {
+          "etiket": "Video #16",
+          "verim": 308693704.0,
+          "izlenme": 308693704
+        },
+        {
+          "etiket": "Video #17",
+          "verim": 302964949.0,
+          "izlenme": 302964949
+        },
+        {
+          "etiket": "Video #18",
+          "verim": 299428582.0,
+          "izlenme": 299428582
+        },
+        {
+          "etiket": "Video #19",
+          "verim": 292800348.0,
+          "izlenme": 292800348
+        },
+        {
+          "etiket": "Video #20",
+          "verim": 291174579.0,
+          "izlenme": 291174579
+        },
+        {
+          "etiket": "Video #21",
+          "verim": 287798640.0,
+          "izlenme": 287798640
+        },
+        {
+          "etiket": "Video #22",
+          "verim": 282408711.0,
+          "izlenme": 282408711
+        },
+        {
+          "etiket": "Video #23",
+          "verim": 281227973.0,
+          "izlenme": 281227973
+        },
+        {
+          "etiket": "Video #24",
+          "verim": 268072868.0,
+          "izlenme": 268072868
+        },
+        {
+          "etiket": "Video #25",
+          "verim": 266170239.0,
+          "izlenme": 266170239
+        },
+        {
+          "etiket": "Video #26",
+          "verim": 261902655.0,
+          "izlenme": 261902655
+        },
+        {
+          "etiket": "Video #27",
+          "verim": 258007234.0,
+          "izlenme": 258007234
+        },
+        {
+          "etiket": "Video #28",
+          "verim": 257081165.0,
+          "izlenme": 257081165
+        },
+        {
+          "etiket": "Video #29",
+          "verim": 256359845.0,
+          "izlenme": 256359845
+        },
+        {
+          "etiket": "Video #30",
+          "verim": 256192292.0,
+          "izlenme": 256192292
+        },
+        {
+          "etiket": "Video #31",
+          "verim": 256039081.0,
+          "izlenme": 256039081
+        },
+        {
+          "etiket": "Video #32",
+          "verim": 251690545.0,
+          "izlenme": 251690545
+        },
+        {
+          "etiket": "Video #33",
+          "verim": 251319765.0,
+          "izlenme": 251319765
+        },
+        {
+          "etiket": "Video #34",
+          "verim": 250051666.0,
+          "izlenme": 250051666
+        },
+        {
+          "etiket": "Video #35",
+          "verim": 250031301.0,
+          "izlenme": 250031301
+        },
+        {
+          "etiket": "Schau dir megas Video an! #TikTok >",
+          "verim": 249373245.0,
+          "izlenme": 249373245
+        },
+        {
+          "etiket": "Video #37",
+          "verim": 247894078.0,
+          "izlenme": 247894078
+        },
+        {
+          "etiket": "Video #38",
+          "verim": 245536092.0,
+          "izlenme": 245536092
+        },
+        {
+          "etiket": "Video #39",
+          "verim": 245326249.0,
+          "izlenme": 245326249
+        },
+        {
+          "etiket": "Video #40",
+          "verim": 242495548.0,
+          "izlenme": 242495548
+        },
+        {
+          "etiket": "Video #41",
+          "verim": 241123182.0,
+          "izlenme": 241123182
+        },
+        {
+          "etiket": "Video #42",
+          "verim": 240375495.0,
+          "izlenme": 240375495
+        },
+        {
+          "etiket": "Video #43",
+          "verim": 238264305.0,
+          "izlenme": 238264305
+        },
+        {
+          "etiket": "Schau dir Trinh Hyys Video an! #TikT",
+          "verim": 228644308.0,
+          "izlenme": 228644308
+        },
+        {
+          "etiket": "Video #45",
+          "verim": 225747421.0,
+          "izlenme": 225747421
+        },
+        {
+          "etiket": "Video #46",
+          "verim": 222664418.0,
+          "izlenme": 222664418
+        },
+        {
+          "etiket": "Video #47",
+          "verim": 222231780.0,
+          "izlenme": 222231780
+        },
+        {
+          "etiket": "Video #48",
+          "verim": 221394160.0,
+          "izlenme": 221394160
+        },
+        {
+          "etiket": "Video #49",
+          "verim": 217439091.0,
+          "izlenme": 217439091
+        },
+        {
+          "etiket": "Video #50",
+          "verim": 216611503.0,
+          "izlenme": 216611503
+        }
+      ]
+    }
+  }
+}

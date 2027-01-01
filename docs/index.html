@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TikTok Verim Sıralaması</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+    .panel { display: flex; gap: 1rem; flex-wrap: wrap; align-items: end; margin-bottom: 1.5rem; }
+    label { display: flex; flex-direction: column; font-size: 0.9rem; gap: 0.35rem; }
+    select { padding: 0.45rem 0.7rem; font-size: 1rem; }
+    canvas { width: 100%; height: 420px; border: 1px solid #ddd; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Aya Göre Verimi En Yüksek Videolar</h1>
+
+  <div class="panel">
+    <label>
+      Ay seç
+      <select id="aySelect"></select>
+    </label>
+    <label>
+      Gösterilecek video sayısı
+      <select id="topSelect">
+        <option value="3">İlk 3</option>
+        <option value="5">İlk 5</option>
+        <option value="10" selected>İlk 10</option>
+        <option value="50">İlk 50</option>
+      </select>
+    </label>
+  </div>
+
+  <canvas id="grafik" width="920" height="420"></canvas>
+
+  <script>
+    let paket = null;
+    const aySelect = document.getElementById("aySelect");
+    const topSelect = document.getElementById("topSelect");
+    const canvas = document.getElementById("grafik");
+    const ctx = canvas.getContext("2d");
+
+    function ciz() {
+      if (!paket) return;
+      const ay = aySelect.value;
+      const n = topSelect.value;
+      const kayitlar = (paket.veri[ay] && paket.veri[ay][n]) || [];
+
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const pad = { top: 28, right: 20, bottom: 95, left: 65 };
+      const w = canvas.width - pad.left - pad.right;
+      const h = canvas.height - pad.top - pad.bottom;
+
+      if (!kayitlar.length) {
+        ctx.fillText("Bu seçim için veri yok.", pad.left, pad.top + 20);
+        return;
+      }
+
+      const maxVal = Math.max(...kayitlar.map(k => k.verim), 1);
+      const step = w / kayitlar.length;
+      const barW = Math.max(4, step * 0.7);
+
+      kayitlar.forEach((k, i) => {
+        const barH = (k.verim / maxVal) * h;
+        const x = pad.left + i * step + (step - barW) / 2;
+        const y = pad.top + h - barH;
+
+        ctx.fillStyle = "#1B4181";
+        ctx.fillRect(x, y, barW, barH);
+
+        if (kayitlar.length <= 15) {
+          ctx.fillStyle = "#111";
+          ctx.font = "11px sans-serif";
+          ctx.fillText(k.etiket.slice(0, 12), x, pad.top + h + 16);
+        }
+      });
+
+      ctx.fillStyle = "#333";
+      ctx.font = "12px sans-serif";
+      ctx.fillText(`Maks verim: ${maxVal}`, pad.left, 16);
+    }
+
+    fetch("./ozet_top_n.json")
+      .then(r => r.json())
+      .then(data => {
+        paket = data;
+        data.aylar.forEach(ay => {
+          const opt = document.createElement("option");
+          opt.value = ay;
+          opt.textContent = ay;
+          aySelect.appendChild(opt);
+        });
+        aySelect.addEventListener("change", ciz);
+        topSelect.addEventListener("change", ciz);
+        ciz();
+      });
+  </script>
+</body>
+</html>
